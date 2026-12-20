@@ -41,7 +41,7 @@ Dentro de la consola de OrvynOS puedes utilizar las siguientes instrucciones bá
 
 No necesitas compilar el código fuente para probar el sistema. Puedes descargar directamente las imágenes **`.iso` booteables** de todas las versiones desde el servidor oficial:
 
-👉 **[Descargar OrvynOS Official Download Center](https://netlify.app)**
+👉 **[Descargar OrvynOS Official Download Center](https://orvynos-download.netlify.app)**
 
 ### Ejecutar en Máquina Virtual (QEMU / VirtualBox)
 
@@ -69,6 +69,6 @@ qemu-system-i386 -cdrom orvynos-v0.2.9.iso -m 128M
 
 Desarrollado por **Gabriel** (`@gabrosito999-eng`).
 
-* **Web Oficial / Descargas:** [orvynos-download.netlify.app](https://netlify.app)
-* **TikTok:** [@_mnt_c_users_gabriel](https://tiktok.com) — Sigue el desarrollo diario, pruebas en vivo y avances de la versión *Revolution*.
+* **Web Oficial / Descargas:** [orvynos-download.netlify.app](https://orvynos-download.netlify.app)
+* **TikTok:** [@_mnt_c_users_gabriel](https://www.tiktok.com/@_mnt_c_users_gabriel) — Sigue el desarrollo diario, pruebas en vivo y avances de la versión *Revolution*.
 * **Contribuciones:** Las sugerencias, reportes de errores y *pull requests* son bienvenidos.
